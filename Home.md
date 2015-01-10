@@ -1,7 +1,5 @@
 Welcome to the mmlgb wiki!
 
-## Syntax ##
-
 ## Commands ##
 
 | Command | Description |

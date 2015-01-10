@@ -1,3 +1,5 @@
-* Home
-* Manual
-* Data format
+Home
+
+Manual
+
+Data format

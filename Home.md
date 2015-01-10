@@ -10,6 +10,7 @@ Welcome to the mmlgb wiki!
 | `>`, `<` | Go one octave up or down. |
 | `l` | Followed by number specified default note length. |
 | `v` | Followed by number 0-15 sets channel volume. Volume is not changed until note is retriggered. For wave channel 0 means off and 1-15 is on. |
+| `;` | Comment. Remaining part of line is ignored. |
 
 ## Macros ##
 

@@ -1,5 +1,3 @@
-Home
+[Home (Manual)](Manual)
 
-Manual
-
-Data format
+[Data format](Data-format)

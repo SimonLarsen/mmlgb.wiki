@@ -17,7 +17,7 @@ A song is stored as a 8-bit unsigned byte array containing first a header, then 
 |:-------|:-----|:------------|
 | 0 | 1 | TIMA interrupt modulo |
 | 1 | 1 | Updates for tick |
-| 2 | 1 | Data start for channel 1 |
-| 3 | 1 | Data start for channel 1 |
-| 4 | 1 | Data start for channel 1 |
-| 5 | 1 | Data start for channel 1 |
+| 2 | Variable size | Data start for channel 1 |
+| ? | Variable size | Data start for channel 2 |
+| ? | Variable size | Data start for channel 3 |
+| ? | Variable size | Data start for channel 4 |

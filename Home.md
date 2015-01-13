@@ -4,10 +4,10 @@ Welcome to the mmlgb wiki!
 
 | Command | Description |
 |:--------|:------------|
-| `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes. Specify length by appending number, e.g. `c#4` is a C# quater note. |
+| `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes. Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..` for dotted and double dotted notes. |
 | `r` | Rest. Specify length by appending number. |
 | `o` | Followed by number specifies to change octave. |
-| `>`, `<` | Go one octave up or down. |
+| `>`,`<` | Go one octave up or down. |
 | `l` | Followed by number specified default note length. |
 | `v` | Followed by number 0-15 sets channel volume. Volume is not changed until note is retriggered. For wave channel 0 means off and 1-15 is on. |
 | `;` | Comment. Remaining part of line is ignored. |

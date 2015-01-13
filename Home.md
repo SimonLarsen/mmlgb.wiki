@@ -4,7 +4,7 @@ Welcome to the mmlgb wiki!
 
 | Command | Description |
 |:--------|:------------|
-| `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes. Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..` for dotted and double dotted notes. |
+| `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes.<br>Specify length by appending number, e.g. `c#4` is a C# quater note.<br>Add `.`/`..` for dotted and double dotted notes. |
 | `r` | Rest. Specify length by appending number. |
 | `o` | Followed by number specifies to change octave. |
 | `>`,`<` | Go one octave up or down. |

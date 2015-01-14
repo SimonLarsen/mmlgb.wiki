@@ -8,7 +8,7 @@ Welcome to the mmlgb wiki!
 | `r` | Rest. Specify length by appending number. |
 | `o` | Followed by number specifies to change octave. |
 | `>`,`<` | Go one octave up or down. |
-| `l` | Followed by number specified default note length. |
+| `l` | Followed by number specified default note length. Add `.`/`..` for dotted and double dotted notes. |
 | `v` | Followed by number 0-15 sets channel volume. Volume is not changed until note is retriggered. For wave channel 0 means off and 1-15 is on. |
 | `;` | Comment. Remaining part of line is ignored. |
 

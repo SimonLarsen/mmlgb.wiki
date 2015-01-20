@@ -4,7 +4,7 @@ A song is stored as a 8-bit unsigned byte array containing first a header, then 
 
 | Section | Size | Description |
 |:--------|:------|:------------|
-| Header  | 4 bytes | Meta data and layout information |
+| Header  | 8 bytes | Meta data and layout information |
 | Wave data | n*16 bytes | Wave data definitions |
 | Channel 1 data | Variable size | Data for channel 1 |
 | Channel 2 data | Variable size | Data for channel 2 |
@@ -15,7 +15,7 @@ A song is stored as a 8-bit unsigned byte array containing first a header, then 
 
 | Offset | Size | Description |
 |:-------|:-----|:------------|
-| 0 | Variable size | Data start for channel 1 |
-| ? | Variable size | Data start for channel 2 |
-| ? | Variable size | Data start for channel 3 |
-| ? | Variable size | Data start for channel 4 |
+| 0 | 2 bytes | Data start for channel 1 |
+| 2 | 2 bytes | Data start for channel 2 |
+| 4 | 2 bytes | Data start for channel 3 |
+| 6 | 2 bytes | Data start for channel 4 |

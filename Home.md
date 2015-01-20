@@ -27,13 +27,19 @@ A triangle wave can for instance be defined with:
 
 This data can then be loaded to the channel using `@w0`.
 
-### Channel envelope ###
+### Volume envelope ###
 
-Volume envelopes for channel 1, 2 and 4 are defined using the `@env` macro. It takes two arguments: A direction (1 for increasing, 0 for decreasing) and a length from 0-7.
+The volume envelope for channels 1, 2 and 4 are changed using the `@ve[length]` macro, where `length` is a number for -7 to 7. When `length` < 0 the volume is decreasing, otherwise it is increasing.
 
-For instance a decreasing, short envelope is defined with:
+For instance `@ve-3` sets a short, decreasing envelope.
+
+### Wave pattern duty ###
+
+Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where `duty` is a number from 0 to 4.
+
 ```
-@env1 = {0, 3}
+0: 12.5% |_‾‾‾‾‾‾‾_‾‾‾‾‾‾‾_‾‾‾‾‾‾‾|
+1:   25% |__‾‾‾‾‾‾__‾‾‾‾‾‾__‾‾‾‾‾‾|
+2:   50% |____‾‾‾‾____‾‾‾‾____‾‾‾‾|
+3:   75% |______‾‾______‾‾______‾‾|
 ```
-
-The envelope is then applied to a channel using `@env1`.

@@ -17,15 +17,15 @@ Welcome to the mmlgb wiki!
 
 ### Wave data ###
 
-Wave channel data is defined using the `@w` macro. It takes an identifier and 32 4-bit samples (values from 0-15). 
+Wave channel data is defined using the `@wave` macro. It takes an identifier and 32 4-bit samples (values from 0-15). 
 
 A triangle wave can for instance be defined with:
 
 ```
-@w0 = {7, 8, 9, 10, 11, 12, 13, 14, 15, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7}
+@wave0 = {7, 8, 9, 10, 11, 12, 13, 14, 15, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7}
 ```
 
-This data can then be loaded to the channel using `@w0`.
+This data can then be loaded to the channel using `@wave0`.
 
 ### Volume envelope ###
 
@@ -35,7 +35,7 @@ For instance `@ve-3` sets a short, decreasing envelope.
 
 ### Wave pattern duty ###
 
-Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where `duty` is a number from 0 to 4.
+Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where `duty` is a number from 0-3.
 
 ```
 0: 12.5% |_‾‾‾‾‾‾‾_‾‾‾‾‾‾‾_‾‾‾‾‾‾‾|

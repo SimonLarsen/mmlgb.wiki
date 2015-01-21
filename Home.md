@@ -12,6 +12,7 @@ Welcome to the mmlgb wiki!
 | `v` | Followed by number 0-15 sets channel volume. Volume is not changed until note is retriggered.<br>Channel 3 (wave) only takes values 0-3. |
 | `;` | Comment. Remaining part of line is ignored. |
 | `t` | Set tempo in BPM. Affects all channels at once. |
+| `w` | Wait. Specify length by appending number. Similar to `r` but does not mute current note. |
 
 ## Macros ##
 

@@ -52,3 +52,7 @@ Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where 
 3    |           |   |  75%
      |           |___|
 ```
+
+### Limitations ###
+
+* Dots must follow a length. This means `A l4 c.` is not allowed. Use `A c4.` for now.

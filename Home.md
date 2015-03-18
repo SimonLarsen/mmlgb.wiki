@@ -5,7 +5,7 @@ Welcome to the mmlgb wiki!
 | Command | Description |
 |:--------|:------------|
 | `ABCD` | Defines current channel(s). `A` is square 1, `B` is square 2, `C` is wave channel and `D` is noise.<br>Multiple channels can be used e.g. `AB t120 cdef...` |
-| `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes.<br>Specify length by appending number, e.g. `c#4` is a C# quater note.<br>Add `.`/`..` for dotted and double dotted notes. |
+| `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes.<br> |
 | `r` | Rest. Specify length by appending number. |
 | `o` | Followed by number to change octave. |
 | `>`,`<` | Go one octave up or down. |
@@ -18,9 +18,13 @@ Welcome to the mmlgb wiki!
 
 ### Numbers ###
 
-All numbers are assumed to be decimal numbers. Use `0x` prefix for hex numbers (e.g. `0xA3` is 163).
+All numbers are assumed to be decimal numbers. Use `0x` prefix for hex numbers (e.g. `0xA3` is 163) or `0b` for binary (e.g. `0b10100011`).
 
 ### Note length ###
+
+Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..` for dotted and double dotted notes.
+
+Use `=X` to set frame specific length, e.g. `c#=4` for 4 frames.
 
 ## Macros ##
 

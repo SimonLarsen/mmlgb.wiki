@@ -30,7 +30,7 @@ This data can then be loaded to the channel using `@wave0`.
 
 ### Volume envelope ###
 
-The volume envelope for channels 1, 2 and 4 are changed using the `@ve[length]` macro, where `length` is a number for -7 to 7. When `length` < 0 the volume is decreasing, otherwise it is increasing.
+The volume envelope for channels 1, 2 and 4 are changed using the `@ve[length]` macro, where `length` is a number from -7 to 7. When `length` < 0 the volume is decreasing, when `length`> 0 it is increasing.
 
 For instance `@ve-3` sets a short, decreasing envelope.
 

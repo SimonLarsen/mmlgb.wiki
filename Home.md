@@ -16,6 +16,12 @@ Welcome to the mmlgb wiki!
 | `w` | Wait. Specify length by appending number. Similar to `r` but does not mute current note. |
 | `L` | Set loop point. |
 
+### Numbers ###
+
+All numbers are assumed to be decimal numbers. Use `0x` prefix for hex numbers (e.g. `0xA3` is 163).
+
+### Note length ###
+
 ## Macros ##
 
 ### Wave data ###

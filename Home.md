@@ -4,7 +4,7 @@ Welcome to the mmlgb wiki!
 
 | Command | Description |
 |:--------|:------------|
-| `ABCD` | Defines current channel(s). `A` is square 1, `B` is square 2, `C` is wave channel and `D` is noise. |
+| `ABCD` | Defines current channel(s). `A` is square 1, `B` is square 2, `C` is wave channel and `D` is noise.<br>Multiple channels can be used e.g. `AB t120 cdef...` |
 | `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes.<br>Specify length by appending number, e.g. `c#4` is a C# quater note.<br>Add `.`/`..` for dotted and double dotted notes. |
 | `r` | Rest. Specify length by appending number. |
 | `o` | Followed by number to change octave. |

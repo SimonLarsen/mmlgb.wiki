@@ -4,6 +4,7 @@ Welcome to the mmlgb wiki!
 
 | Command | Description |
 |:--------|:------------|
+| `ABCD` | Defines current channel(s). `A` is square 1, `B` is square 2, `C` is wave channel and `D` is noise. |
 | `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes.<br>Specify length by appending number, e.g. `c#4` is a C# quater note.<br>Add `.`/`..` for dotted and double dotted notes. |
 | `r` | Rest. Specify length by appending number. |
 | `o` | Followed by number to change octave. |
@@ -13,6 +14,7 @@ Welcome to the mmlgb wiki!
 | `;` | Comment. Remaining part of line is ignored. |
 | `t` | Set tempo in BPM. Affects all channels at once. |
 | `w` | Wait. Specify length by appending number. Similar to `r` but does not mute current note. |
+| `L` | Set loop point. |
 
 ## Macros ##
 

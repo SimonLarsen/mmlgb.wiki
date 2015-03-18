@@ -22,7 +22,18 @@ All numbers are assumed to be decimal numbers. Use `0x` prefix for hex numbers (
 
 ### Note length ###
 
-Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..` for dotted and double dotted notes.
+Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..` for dotted and double dotted notes. Supported lengths:
+
+| Value | Length |
+|:------|:-------|
+| `1` | Whole note |
+| `2` | Half note |
+| `3` | Half triplet note |
+| `4` | Quarter note |
+| `6` | Quarter triplet note |
+| `8` | Eighth note |
+| `12` | Eighth triplet note |
+| `16` | Sixteenth note |
 
 Use `=X` to set frame specific length, e.g. `c#=4` for 4 frames.
 

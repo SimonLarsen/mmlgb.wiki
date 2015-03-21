@@ -4,6 +4,7 @@ Welcome to the mmlgb wiki!
 
 | Command | Description |
 |:--------|:------------|
+| `;` | Comment. Remaining part of line is ignored. |
 | `ABCD` | Defines current channel(s). `A` is square 1, `B` is square 2, `C` is wave channel and `D` is noise.<br>Multiple channels can be used e.g. `AB t120 cdef...` |
 | `cdefgab` | Play note. Append `#`/`+` for sharp notes and `-` for flat notes.<br> |
 | `r` | Rest. Specify length by appending number. |
@@ -11,7 +12,6 @@ Welcome to the mmlgb wiki!
 | `>`,`<` | Go one octave up or down. |
 | `l` | Followed by number specifies default note length. Add `.`/`..` for dotted and double dotted notes. |
 | `v` | Followed by number 0-15 sets channel volume. Volume is not changed until note is retriggered.<br>Channel 3 (wave) only takes values 0-3. |
-| `;` | Comment. Remaining part of line is ignored. |
 | `t` | Set tempo in BPM. Affects all channels at once. |
 | `w` | Wait. Specify length by appending number. Similar to `r` but does not mute current note. |
 | `y` | Followed by either `-1`, `0` or `1` sets channel panning. `-1` is left channel only, `1` is right channel only and `0` is both. |

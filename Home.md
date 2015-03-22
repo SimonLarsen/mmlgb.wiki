@@ -44,10 +44,10 @@ The follow notes are valid for each channel. Using notes outside of these ranges
 
 | Channel | First note | Last note |
 |:--------|:-----------|:----------|
-| Square 1 (A) | `c2` | `b8` |
-| Square 2 (B) | `c2` | `b8` |
-| Wave (C) | `c2` | `b8` |
-| Noise (D) | `c1` | `g8` |
+| (A) Square 1 | `c2` | `b8` |
+| (B) Square 2 | `c2` | `b8` |
+| (C) Wave | `c2` | `b8` |
+| (D) Noise | `c1` | `g8` |
 
 ## Macros ##
 

@@ -58,7 +58,7 @@ Wave channel data is defined using the `@wave` macro. It takes an identifier and
 A triangle wave can for instance be defined with:
 
 ```
-@wave0 = {7, 8, 9, 10, 11, 12, 13, 14, 15, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7}
+@wave0 = {7 8 9 10 11 12 13 14 15 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0 1 2 3 4 5 6 7}
 ```
 
 This data can then be loaded to the channel using `@wave0`.

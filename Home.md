@@ -38,6 +38,17 @@ Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..`
 
 Use `=X` to set frame specific length, e.g. `c#=4` for 4 frames.
 
+### Valid notes ###
+
+The follow notes are valid for each channel. Using notes outside of these ranges is undefined.
+
+| Channel | First note | Last note |
+|:--------|:-----------|:----------|
+| Square 1 (A) | `c2` | `b8` |
+| Square 2 (B) | `c2` | `b8` |
+| Wave (C) | `c2` | `b8` |
+| Noise (D) | `c1` | `g8` |
+
 ## Macros ##
 
 ### Wave data ###

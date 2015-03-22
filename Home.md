@@ -71,7 +71,7 @@ For instance `@ve-3` sets a short, decreasing envelope.
 
 ### Wave pattern duty ###
 
-Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where `duty` is a number from 0-3.
+Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where `duty` is a number from 0-3. For instance `@wd2` set a 50% duty cycle.
 
 ```
       _

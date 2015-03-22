@@ -27,12 +27,12 @@ Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..`
 
 | Value | Length | Frames |
 |:------|:-------|-------:|
-| `1` | Whole note | 192 |
-| `2` | Half note | 96 |
-| `3` | Half triplet note | 64 |
-| `4` | Quarter note | 48 |
-| `6` | Quarter triplet note | 32 |
-| `8` | Eighth note | 24 |
+| `1`  | Whole note | 192 |
+| `2`  | Half note | 96 |
+| `3`  | Half triplet note | 64 |
+| `4`  | Quarter note | 48 |
+| `6`  | Quarter triplet note | 32 |
+| `8`  | Eighth note | 24 |
 | `12` | Eighth triplet note | 16 |
 | `16` | Sixteenth note | 12 |
 
@@ -44,10 +44,10 @@ The follow notes are valid for each channel. Using notes outside of these ranges
 
 | Channel | First note | Last note |
 |:--------|:-----------|:----------|
-| (A) Square 1 | `c2` | `b8` |
-| (B) Square 2 | `c2` | `b8` |
-| (C) Wave | `c2` | `b8` |
-| (D) Noise | `c1` | `g8` |
+| (A) Square 1 | `C2` | `B8` |
+| (B) Square 2 | `C2` | `B8` |
+| (C) Wave     | `C2` | `B8` |
+| (D) Noise    | `C1` | `G8` |
 
 ## Macros ##
 

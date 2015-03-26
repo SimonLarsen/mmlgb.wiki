@@ -24,7 +24,7 @@ All numbers are assumed to be decimal numbers. Use `0x` prefix for hex numbers (
 
 ### Note length ###
 
-Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..` for dotted and double dotted notes. Supported lengths:
+Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..`/... for dotted and double dotted notes etc.. Supported lengths:
 
 | Value | Length | Frames |
 |:------|:-------|-------:|

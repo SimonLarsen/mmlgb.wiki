@@ -41,7 +41,7 @@ Use `=X` to set frame specific length, e.g. `c#=4` for 4 frames.
 
 ### Valid notes ###
 
-The follow notes are valid for each channel. Using notes outside of these ranges is undefined.
+The following notes are valid for each channel. Using notes outside of these ranges is undefined.
 
 | Channel | First note | Last note |
 |:--------|:-----------|:----------|

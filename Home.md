@@ -15,7 +15,7 @@ Welcome to the mmlgb wiki!
 | `t` | Set tempo in BPM. Affects all channels at once. |
 | `w` | Wait. Specify length by appending number. Similar to `r` but does not mute current note. |
 | `y` | Followed by either `-1`, `0` or `1` sets channel panning. `-1` is left channel only, `1` is right channel only and `0` is both. |
-| `[...]n` | Repeat block `n` times. Nested repetitions are not allowed (e.g. `[[...]2 ...]4`) |
+| `[...]n` | Repeat block `n` times. |
 | `L` | Set loop point. |
 
 ### Numbers ###

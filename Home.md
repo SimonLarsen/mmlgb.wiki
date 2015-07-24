@@ -39,6 +39,8 @@ Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..`
 
 Use `=X` to set frame specific length, e.g. `c#=4` for 4 frames.
 
+Use `^` to tie multiple note lengths together, e.g. `c4^4` is equivalent to `c2`.
+
 ### Valid notes ###
 
 The following notes are valid for each channel. Using notes outside of these ranges is undefined.

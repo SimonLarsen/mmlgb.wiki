@@ -93,7 +93,7 @@ Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where 
 
 ### Portamento ###
 
-Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 15. Use `@p0` to turn portamento off again.
+Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 128. Use `@p0` to turn portamento off again.
 
 ### Limitations ###
 

@@ -54,7 +54,7 @@ The following notes are valid for each channel. Using notes outside of these ran
 
 ## Macros ##
 
-### Wave data ###
+### Wave data (Channel 3) ###
 
 Wave channel data is defined using the `@wave` macro. It takes an identifier and 32 4-bit samples (values from 0-15). 
 
@@ -66,15 +66,15 @@ A triangle wave can for instance be defined with:
 
 This data can then be loaded to the channel using `@wave0`.
 
-### Volume envelope ###
+### Volume envelope (Channel 1, 2, 4) ###
 
-The volume envelope for channels 1, 2 and 4 are changed using the `@ve[length]` macro, where `length` is a number from -7 to 7. When `length` < 0 the volume is decreasing, when `length`> 0 it is increasing.
+The volume envelope is changed using the `@ve[length]` macro, where `length` is a number from -7 to 7. When `length` < 0 the volume is decreasing, when `length`> 0 it is increasing.
 
 For instance `@ve-3` sets a short, decreasing envelope.
 
-### Wave pattern duty ###
+### Wave pattern duty (Channel 1, 2) ###
 
-Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where `duty` is a number from 0 to 3. For instance `@wd2` set a 50% duty cycle.
+Wave pattern duty is set using the `@wd[duty]` macro, where `duty` is a number from 0 to 3. For instance `@wd2` set a 50% duty cycle.
 
 ```
       _
@@ -91,13 +91,13 @@ Wave pattern duty for channel 1 and 2 is set using the `@wd[duty]` macro, where 
      |           |___|
 ```
 
-### Portamento ###
+### Portamento (Channel 1, 2, 4) ###
 
 Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 128. Use `@p0` to turn portamento off again.
 
-### Vibrato ###
+### Vibrato (Channel 1, 2, 4) ###
 
-Vibrato is enabled using the `@v[speed],[depth]` macro. Use `@v0,0` to disable.
+Vibrato is enabled using the `@v[speed],[depth]` macro, where speed is a value from 1 to 15 and depth is a value from 1 to 15. Use `@v0,0` to disable.
 
 ### Limitations ###
 

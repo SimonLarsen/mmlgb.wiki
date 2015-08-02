@@ -36,6 +36,8 @@ Specify length by appending number, e.g. `c#4` is a C# quater note. Add `.`/`..`
 | `8`  | Eighth note | 24 |
 | `12` | Eighth triplet note | 16 |
 | `16` | Sixteenth note | 12 |
+| `24` | Sixteenth triplet note | 8 |
+| `32` | Thirty-second note | 6 |
 
 Use `=X` to set frame specific length, e.g. `c#=4` for 4 frames.
 

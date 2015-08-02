@@ -97,7 +97,7 @@ Wave pattern duty is set using the `@wd[duty]` macro, where `duty` is a number f
 
 Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 128. Use `@p0` to turn portamento off again.
 
-### Vibrato (Channel 1, 2, 4) ###
+### Vibrato (Channel 1, 2) ###
 
 Vibrato is enabled using the `@v[speed],[depth]` macro, where `speed` is a value from 1 to 15 and `depth` is a value from 1 to 7. Use `@v0,0` to disable.
 

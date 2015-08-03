@@ -95,11 +95,16 @@ Wave pattern duty is set using the `@wd[duty]` macro, where `duty` is a number f
 
 ### Portamento (Channel 1, 2, 4) ###
 
-Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 128. Use `@p0` to turn portamento off again.
+Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 128.
+
+Use `@p0` to turn disable portamento again.
 
 ### Vibrato (Channel 1, 2) ###
 
-Vibrato is enabled using the `@v[speed],[depth]` macro, where `speed` is a value from 1 to 15 and `depth` is a value from 1 to 15. Use `@v0,0` to disable.
+Vibrato is enabled using the `@v[speed],[depth],[delay]` macro, where `speed` is a value from 1 to 15, `depth` is a value from 1 to 15 and `delay` is a note length.
+The `delay` argument is optional and defaults to no delay if omitted.
+
+Use `@v0,0` to disable vibrato again.
 
 ### Limitations ###
 

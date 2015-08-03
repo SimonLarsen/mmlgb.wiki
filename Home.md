@@ -99,7 +99,7 @@ Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1
 
 ### Vibrato (Channel 1, 2) ###
 
-Vibrato is enabled using the `@v[speed],[depth]` macro, where `speed` is a value from 1 to 15 and `depth` is a value from 1 to 7. Use `@v0,0` to disable.
+Vibrato is enabled using the `@v[speed],[depth]` macro, where `speed` is a value from 1 to 15 and `depth` is a value from 1 to 15. Use `@v0,0` to disable.
 
 ### Limitations ###
 

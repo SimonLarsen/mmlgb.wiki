@@ -106,6 +106,18 @@ The `delay` argument is optional and defaults to no delay if omitted.
 
 Use `@v0,0` to disable vibrato again.
 
+### User macros ###
+
+Users can define their own macros with `@@[id] = { [data] }`. Calling `@@[id]` is then equivalent to inserting the corresponding data.
+
+Example
+```
+@@1 = { v13 @ev-5 @v4,5 }
+A l8 cdef @@1 g
+; Equivalent to
+; A l8 cdef v13 @ev-5 @v4,5 g
+```
+
 ### Limitations ###
 
 * Dots must follow a length. This means `A l4 c.` is not allowed. Use `A c4.` for now.

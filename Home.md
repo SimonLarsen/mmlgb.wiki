@@ -121,3 +121,4 @@ A l8 cdef @@1 g
 ### Limitations ###
 
 * Dots must follow a length. This means `A l4 c.` is not allowed. Use `A c4.` for now.
+* Lengths of more than 255 frames are not allowed for the `l` command.

@@ -106,6 +106,10 @@ The `delay` argument is optional and defaults to no delay if omitted.
 
 Use `@v0,0` to disable vibrato again.
 
+### Noise channel counter step ###
+
+Bit 3 of the noise channel polynomial counter can be set using the `@ns[state]` macro where `state` is either 0 or 1. Setting `@ns1` will make noise appear more like tone than noise.
+
 ### User macros ###
 
 Users can define their own macros with `@@[id] = { [data] }`. Calling `@@[id]` is then equivalent to inserting the corresponding data.

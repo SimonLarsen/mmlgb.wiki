@@ -106,7 +106,13 @@ The `delay` argument is optional and defaults to no delay if omitted.
 
 Use `@v0,0` to disable vibrato again.
 
-### Noise channel counter step ###
+### Pitch offset (Channel 1, 2, 3) ###
+
+Channel pitch offset is enabled using the `@po[offset]` macro, where `offset` is a value from -127 to 127.
+
+Use `@po0` to disable again.
+
+### Noise channel counter step (Channel 4) ###
 
 Bit 3 of the noise channel polynomial counter can be set using the `@ns[state]` macro where `state` is either 0 or 1. Setting `@ns1` will make noise appear more like tone than noise.
 

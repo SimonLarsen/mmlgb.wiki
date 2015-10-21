@@ -1,5 +1,16 @@
 Welcome to the mmlgb wiki!
 
+## Channels ##
+
+The Game Boy has four sound channels: Two square waves, one user defined wave and a noise generator. Throughout this document the channels will be referred to as channel 1 through 4.
+
+| Number | Channel  |
+|:-------|:---------|
+| 1      | Square 1 |
+| 2      | Square 2 |
+| 3      | Wave     |
+| 4      | Noise    |
+
 ## Commands ##
 
 | Command | Description |

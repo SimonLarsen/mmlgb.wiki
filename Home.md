@@ -76,7 +76,7 @@ For instance `@ve-3` sets a short, decreasing envelope.
 
 ### Wave pattern duty (Channel 1, 2) ###
 
-Wave pattern duty is set using the `@wd[duty]` macro, where `duty` is a number from 0 to 3. For instance `@wd2` set a 50% duty cycle.
+Wave pattern duty is set using the `@wd[duty]` macro, where `duty` is a number from 0 to 3. For instance `@wd2` sets a 50% duty cycle.
 
 ```
       _
@@ -97,7 +97,7 @@ Wave pattern duty is set using the `@wd[duty]` macro, where `duty` is a number f
 
 Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 128.
 
-Use `@p0` to turn disable portamento again.
+Use `@p0` to disable portamento again.
 
 ### Vibrato (Channel 1, 2) ###
 

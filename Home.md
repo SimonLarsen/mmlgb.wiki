@@ -133,10 +133,10 @@ Users can define their own macros with `@@[id] = { [data] }`. Calling `@@[id]` i
 
 Example
 ```
-@@1 = { v13 @ev-5 @v4,5 }
+@@1 = { v13 @ve-5 @v4,5 }
 A l8 cdef @@1 g
 ; Equivalent to
-; A l8 cdef v13 @ev-5 @v4,5 g
+; A l8 cdef v13 @ve-5 @v4,5 g
 ```
 
 ### Limitations ###

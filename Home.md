@@ -106,9 +106,15 @@ Wave pattern duty is set using the `@wd[duty]` macro, where `duty` is a number f
 
 ### Portamento (Channel 1, 2, 4) ###
 
-Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 255.
+Portamento is enabled using the `@p[speed]` macro, where speed is a value from 1 to 127. Use `@p0` to disable again.
 
-Use `@p0` to disable portamento again.
+Note: Portamento and pitch slide cannot be used simultaneously.
+
+### Pitch slide (Channel 1, 2, 4) ###
+
+Pitch slide is enabled using the `@s[speed]` macro, where speed is a value from -127 to 127. Use `@s0` to disable again.
+
+Note: Portamento and pitch slide cannot be used simultaneously.
 
 ### Vibrato (Channel 1, 2) ###
 

@@ -1,4 +1,4 @@
-**As of aa0864d4391490057760a2a84dd4ab117f0b04e8 this information is incorrect. The layout has been changed to accommodate reuse of macro data. This page should be updated to reflect these changes.**
+**As of [aa0864d](https://github.com/SimonLarsen/mmlgb/commit/aa0864d4391490057760a2a84dd4ab117f0b04e8) this information is incorrect. The layout has been changed to accommodate reuse of macro data. This page should be updated to reflect these changes.**
 
 ## Layout ##
 
